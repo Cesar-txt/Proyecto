@@ -104,9 +104,9 @@
             this.gbRegistro.Controls.Add(this.lblAutor);
             this.gbRegistro.Controls.Add(this.txtTitulo);
             this.gbRegistro.Controls.Add(this.lblTitulo);
-            this.gbRegistro.Location = new System.Drawing.Point(567, 371);
+            this.gbRegistro.Location = new System.Drawing.Point(593, 371);
             this.gbRegistro.Name = "gbRegistro";
-            this.gbRegistro.Size = new System.Drawing.Size(296, 272);
+            this.gbRegistro.Size = new System.Drawing.Size(270, 272);
             this.gbRegistro.TabIndex = 2;
             this.gbRegistro.TabStop = false;
             this.gbRegistro.Text = "Registrar nuevo libro";
@@ -131,7 +131,7 @@
             // lblISBN
             // 
             this.lblISBN.AutoSize = true;
-            this.lblISBN.Location = new System.Drawing.Point(196, 112);
+            this.lblISBN.Location = new System.Drawing.Point(215, 112);
             this.lblISBN.Name = "lblISBN";
             this.lblISBN.Size = new System.Drawing.Size(27, 20);
             this.lblISBN.TabIndex = 6;
@@ -217,7 +217,7 @@
             // lblAlgoritmo
             // 
             this.lblAlgoritmo.AutoSize = true;
-            this.lblAlgoritmo.Location = new System.Drawing.Point(226, 193);
+            this.lblAlgoritmo.Location = new System.Drawing.Point(280, 193);
             this.lblAlgoritmo.Name = "lblAlgoritmo";
             this.lblAlgoritmo.Size = new System.Drawing.Size(80, 20);
             this.lblAlgoritmo.TabIndex = 7;
@@ -226,7 +226,7 @@
             // cbAlgoritmo
             // 
             this.cbAlgoritmo.FormattingEnabled = true;
-            this.cbAlgoritmo.Location = new System.Drawing.Point(209, 216);
+            this.cbAlgoritmo.Location = new System.Drawing.Point(263, 216);
             this.cbAlgoritmo.Name = "cbAlgoritmo";
             this.cbAlgoritmo.Size = new System.Drawing.Size(121, 28);
             this.cbAlgoritmo.TabIndex = 6;
@@ -234,7 +234,7 @@
             // cbCampoOrden
             // 
             this.cbCampoOrden.FormattingEnabled = true;
-            this.cbCampoOrden.Location = new System.Drawing.Point(29, 216);
+            this.cbCampoOrden.Location = new System.Drawing.Point(52, 216);
             this.cbCampoOrden.Name = "cbCampoOrden";
             this.cbCampoOrden.Size = new System.Drawing.Size(121, 28);
             this.cbCampoOrden.TabIndex = 5;
@@ -242,7 +242,7 @@
             // lblCampoOrden
             // 
             this.lblCampoOrden.AutoSize = true;
-            this.lblCampoOrden.Location = new System.Drawing.Point(41, 193);
+            this.lblCampoOrden.Location = new System.Drawing.Point(64, 193);
             this.lblCampoOrden.Name = "lblCampoOrden";
             this.lblCampoOrden.Size = new System.Drawing.Size(98, 20);
             this.lblCampoOrden.TabIndex = 4;
@@ -271,10 +271,11 @@
             // 
             // txtBuscar
             // 
-            this.txtBuscar.Location = new System.Drawing.Point(163, 52);
+            this.txtBuscar.Location = new System.Drawing.Point(145, 49);
             this.txtBuscar.Name = "txtBuscar";
             this.txtBuscar.Size = new System.Drawing.Size(100, 26);
             this.txtBuscar.TabIndex = 1;
+            this.txtBuscar.TextChanged += new System.EventHandler(this.txtBuscar_TextChanged);
             // 
             // lblBuscar
             // 
@@ -312,7 +313,7 @@
             // 
             // btnSolicitarPrestamo
             // 
-            this.btnSolicitarPrestamo.Location = new System.Drawing.Point(2, 125);
+            this.btnSolicitarPrestamo.Location = new System.Drawing.Point(6, 119);
             this.btnSolicitarPrestamo.Name = "btnSolicitarPrestamo";
             this.btnSolicitarPrestamo.Size = new System.Drawing.Size(133, 58);
             this.btnSolicitarPrestamo.TabIndex = 4;
@@ -322,15 +323,16 @@
             // 
             // txtTituloPrestamo
             // 
-            this.txtTituloPrestamo.Location = new System.Drawing.Point(157, 89);
+            this.txtTituloPrestamo.Location = new System.Drawing.Point(183, 76);
             this.txtTituloPrestamo.Name = "txtTituloPrestamo";
             this.txtTituloPrestamo.Size = new System.Drawing.Size(100, 26);
             this.txtTituloPrestamo.TabIndex = 3;
+            this.txtTituloPrestamo.TextChanged += new System.EventHandler(this.txtTituloPrestamo_TextChanged);
             // 
             // lblTituloPrestamo
             // 
             this.lblTituloPrestamo.AutoSize = true;
-            this.lblTituloPrestamo.Location = new System.Drawing.Point(203, 52);
+            this.lblTituloPrestamo.Location = new System.Drawing.Point(210, 52);
             this.lblTituloPrestamo.Name = "lblTituloPrestamo";
             this.lblTituloPrestamo.Size = new System.Drawing.Size(48, 20);
             this.lblTituloPrestamo.TabIndex = 2;
@@ -338,7 +340,7 @@
             // 
             // txtUsuarioPrestamo
             // 
-            this.txtUsuarioPrestamo.Location = new System.Drawing.Point(0, 76);
+            this.txtUsuarioPrestamo.Location = new System.Drawing.Point(6, 75);
             this.txtUsuarioPrestamo.Name = "txtUsuarioPrestamo";
             this.txtUsuarioPrestamo.Size = new System.Drawing.Size(100, 26);
             this.txtUsuarioPrestamo.TabIndex = 1;
@@ -346,7 +348,7 @@
             // lblUsuarioPrestamo
             // 
             this.lblUsuarioPrestamo.AutoSize = true;
-            this.lblUsuarioPrestamo.Location = new System.Drawing.Point(27, 53);
+            this.lblUsuarioPrestamo.Location = new System.Drawing.Point(20, 52);
             this.lblUsuarioPrestamo.Name = "lblUsuarioPrestamo";
             this.lblUsuarioPrestamo.Size = new System.Drawing.Size(68, 20);
             this.lblUsuarioPrestamo.TabIndex = 0;
@@ -369,9 +371,9 @@
             // 
             // btnMostrarHistorial
             // 
-            this.btnMostrarHistorial.Location = new System.Drawing.Point(226, 136);
+            this.btnMostrarHistorial.Location = new System.Drawing.Point(212, 126);
             this.btnMostrarHistorial.Name = "btnMostrarHistorial";
-            this.btnMostrarHistorial.Size = new System.Drawing.Size(83, 49);
+            this.btnMostrarHistorial.Size = new System.Drawing.Size(97, 59);
             this.btnMostrarHistorial.TabIndex = 11;
             this.btnMostrarHistorial.Text = "Ver historial";
             this.btnMostrarHistorial.UseVisualStyleBackColor = true;
@@ -423,6 +425,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(1898, 1024);
             this.Controls.Add(this.gbDevolucion);
             this.Controls.Add(this.gbPrestamo);

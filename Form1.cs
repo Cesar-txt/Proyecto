@@ -209,5 +209,15 @@ namespace Proyecto
         {
 
         }
+
+        private void txtTituloPrestamo_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtBuscar_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
